@@ -10,9 +10,9 @@ https://leetcode.com/problems/linked-list-cycle-ii/
 
 ## step2
 
-何を変えたか / なぜ:
+何を変えたか / なぜ: nextではなく今いるnodeで判断することで、headがnullであるケースにも対応。forではなくinを使うことでO(n^2)→O(n)
 
-レビューで何を言われそうか:
+レビューで何を言われそうか:思いつかない
 
 ## step3
 
