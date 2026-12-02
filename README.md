@@ -5,7 +5,7 @@
 
 ## 進捗
 
-arai60: 0 / 60
+arai60: 1 / 60
 
 ---
 
@@ -157,7 +157,7 @@ PR やレビューは webhook で Discord の自分のチャンネルに流れ�
 
 | カテゴリ                  | #    | 問題                                                                                                                             | LeetCode                                                                                      | 済   | 日付  |
 | --------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- | --- | --- |
-| LinkedList            | 141  | [Linked List Cycle](./0141-linked-list-cycle/)                                                                                 | [↗](https://leetcode.com/problems/linked-list-cycle/)                                         |     |     |
+| LinkedList            | 141  | [Linked List Cycle](./0141-linked-list-cycle/)                                                                                 | [↗](https://leetcode.com/problems/linked-list-cycle/)                                         | ✓   | 2026-10-20 |
 | LinkedList            | 142  | [Linked List Cycle II](./0142-linked-list-cycle-ii/)                                                                           | [↗](https://leetcode.com/problems/linked-list-cycle-ii/)                                      |     |     |
 | LinkedList            | 83   | [Remove Duplicates from Sorted List](./0083-remove-duplicates-from-sorted-list/)                                               | [↗](https://leetcode.com/problems/remove-duplicates-from-sorted-list/)                        |     |     |
 | LinkedList            | 82   | [Remove Duplicates from Sorted List II](./0082-remove-duplicates-from-sorted-list-ii/)                                         | [↗](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/)                     |     |     |
