@@ -4,9 +4,9 @@ https://leetcode.com/problems/linked-list-cycle-ii/
 
 ## step1
 
-最初に考えたこと:
+最初に考えたこと:計算量はどのくらいか・何を返せばいいのか。
 
-詰まった点:
+詰まった点:posを返すのかと思い、enumerateについて考えてしまった
 
 ## step2
 
